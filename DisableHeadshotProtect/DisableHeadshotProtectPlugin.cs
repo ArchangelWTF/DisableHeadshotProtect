@@ -7,7 +7,11 @@ using SPT.Reflection.Patching;
 
 namespace DisableHeadshotProtect;
 
-[BepInPlugin("wtf.archangel.disableheadshotprotect", "Disable Headshot Protect", "1.0.0")]
+[BepInPlugin(
+    DisableHeadshotProtectCompileConstants.PLUGIN_GUID,
+    DisableHeadshotProtectCompileConstants.PLUGIN_NAME,
+    DisableHeadshotProtectCompileConstants.PLUGIN_VERSION
+)]
 [BepInIncompatibility("me.sol.sain")]
 public class DisableHeadshotProtectPlugin : BaseUnityPlugin
 {
