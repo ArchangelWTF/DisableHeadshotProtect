@@ -4,7 +4,7 @@
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>disable</Nullable>
 		<LangVersion>latest</LangVersion>
-		<ReleaseOutputDir>..\Build\BepInEx\plugins\</ReleaseOutputDir>
+		<ReleaseOutputDir>..\Build\BepInEx\plugins\archangelwtf-disableheadshotprotect\</ReleaseOutputDir>
 		<!-- CI overrides Version via -p:Version=x.y.z -->
 		<Version>1.0.1</Version>
 		<PluginGuid>wtf.archangel.disableheadshotprotect</PluginGuid>
